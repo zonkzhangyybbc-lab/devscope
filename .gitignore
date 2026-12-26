@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+scan-results/
+devscope-report.md
+example/coverage/

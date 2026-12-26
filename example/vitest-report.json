@@ -1,0 +1,73 @@
+{
+  "numTotalTestSuites": 2,
+  "numPassedTestSuites": 2,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 3,
+  "numPassedTests": 3,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1798214144380,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "Energy model"
+          ],
+          "fullName": "Energy model calculates kinetic energy",
+          "status": "passed",
+          "title": "calculates kinetic energy",
+          "duration": 1.399000000000001,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Energy model"
+          ],
+          "fullName": "Energy model rejects negative mass",
+          "status": "passed",
+          "title": "rejects negative mass",
+          "duration": 1.1492999999999256,
+          "failureMessages": [],
+          "meta": {}
+        },
+        {
+          "ancestorTitles": [
+            "Energy model"
+          ],
+          "fullName": "Energy model formats simulation result",
+          "status": "passed",
+          "title": "formats simulation result",
+          "duration": 0.24059999999997217,
+          "failureMessages": [],
+          "meta": {}
+        }
+      ],
+      "startTime": 1798214145469,
+      "endTime": 1798214145471.2405,
+      "status": "passed",
+      "message": "",
+      "name": "example/tests/energy.test.ts"
+    }
+  ]
+}

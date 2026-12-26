@@ -1,0 +1,38 @@
+{
+  "name": "devscope",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:example": "vitest run example --reporter=json --outputFile=example/vitest-report.json",
+    "test:e2e": "playwright test",
+    "scan": "node --experimental-strip-types scripts/scan.ts",
+    "test:coverage": "vitest run example --coverage.enabled --coverage.reporter=json-summary --coverage.include=example/src/** --coverage.reportsDirectory=example/coverage --reporter=json --outputFile=example/vitest-report.json"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "@radix-ui/react-slot": "^1.2.0",
+    "@xyflow/react": "^12.8.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "monaco-editor": "^0.52.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.0.0",
+    "typescript": "~5.8.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "@vitest/coverage-v8": "^3.2.7",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.0"
+  }
+}
